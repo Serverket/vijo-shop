@@ -1,0 +1,39 @@
+# Dependencies
+node_modules/
+.pnp/
+.pnp.js
+bun.lock
+
+# Bun runtime artifacts
+.bun/
+
+# Build outputs
+/dist/
+/.vite/
+
+# Testing
+/coverage/
+/vitest-*.log
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+bun-debug.log*
+*.log
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# IDE/editor
+.DS_Store
+*.swp
+*.swo
+*.orig
+.idea/
+.vscode/
+
+# Misc
+Thumbs.db
