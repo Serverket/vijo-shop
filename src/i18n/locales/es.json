@@ -1,0 +1,119 @@
+{
+  "global": {
+    "logoLabel": "Logotipo VIJOShop"
+  },
+  "nav": {
+    "categories": "Categorías",
+    "featured": "Destacados",
+    "contact": "Contacto"
+  },
+  "buttons": {
+    "connect": "Conectar",
+    "exploreCategories": "Explorar categorías",
+    "viewFeatured": "Ver destacados",
+    "addToCart": "Añadir al carrito",
+    "buy": "Comprar",
+    "clearCart": "Vaciar carrito",
+    "decrement": "Disminuir cantidad",
+    "increment": "Aumentar cantidad"
+  },
+  "hero": {
+    "badge": "Prototipo VIJOShop",
+    "title": "Gadgets visionarios para creadores y entusiastas.",
+    "subtitle": "Experiencia e-commerce en modo placeholder centrada en tecnología. Navega categorías, explora variantes y arma tu carrito sin fricción.",
+    "previewBadge": "Vista previa",
+    "previewTitle": "Catálogo inmersivo en modo glass",
+    "previewSubtitle": "Presenta tus lanzamientos con tarjetas translúcidas, ilustraciones brillantes y animaciones suaves.",
+    "previewLabels": {
+      "featured": "Destacados",
+      "delivery": "Entrega"
+    },
+    "previewHighlights": {
+      "featured": "+120 gadgets",
+      "delivery": "Entrega express metropolitana"
+    },
+    "previewDescription": "VIJOShop mezcla hardware premium, accesorios creativos y experiencias interactivas para que cada sesión de compra sea memorable."
+  },
+  "productCarousel": {
+    "badge": "Productos destacados",
+    "subtitle": "Explora los gadgets estrella y ajusta cantidades directamente desde la parrilla responsiva.",
+    "available": "Disponible",
+    "total": "Total",
+    "quantity": "Cantidad",
+    "remove": "Quitar {{name}}",
+    "decrement": "Disminuir cantidad",
+    "increment": "Aumentar cantidad",
+    "lineSubtotal": "Subtotal",
+    "cartTotal": "Total",
+    "cartTotalLabel": "Total: {{amount}}",
+    "selectedQuantity": "Cantidad: {{qty}}"
+  },
+  "cart": {
+    "panelTitle": "Panel de compra",
+    "panelSubtitle": "Sigue tu selección en cualquier punto del recorrido.",
+    "empty": "Tu carrito está vacío. Añade gadgets para comenzar.",
+    "unitPrice": "Precio unitario",
+    "estimatedSubtotal": "Subtotal estimado",
+    "totalUnits": "Unidades totales",
+    "subtotal": "Subtotal: {{amount}}",
+    "whatsapp": "Comprar",
+    "mobileCartEmpty": "Carrito vacío",
+    "mobileSelectProducts": "Selecciona productos para comenzar",
+    "mobileLastAdded": "Último añadido",
+    "itemsCount": "{{count}} artículo",
+    "itemsCount_plural": "{{count}} artículos",
+    "subtotalLabel": "Subtotal {{amount}}",
+    "whatsappMessage": "Hola VIJOShop |\nDeseo comprar:\n{{summary}}\n{{total}}"
+  },
+  "contact": {
+    "title": "Contacto directo",
+    "subtitle": "Conecta con nuestro equipo para soporte personalizado y actualizaciones diarias.",
+    "whatsappLabel": "WhatsApp",
+    "whatsappDescription": "Canal directo · Soporte en línea de 9am a 9pm",
+    "instagramLabel": "Instagram",
+    "instagramDescription": "@vijoshop.tech · Historias de lanzamientos",
+    "extraLabel": "Correo",
+    "extraDescription": "Atención personalizada y soporte dedicado."
+  },
+  "footer": {
+    "brandDescription": "Diseñado con glassmorphism, animaciones vivas y checkout omnicanal. Cada iteración se actualiza automáticamente gracias a nuestra PWA.",
+    "explore": "Explora",
+    "contact": "Contacto",
+    "rights": "Todos los derechos reservados.",
+    "updates": "Actualizaciones silenciosas habilitadas · PWA Beta"
+  },
+  "theme": {
+    "dark": "Modo oscuro",
+    "light": "Modo claro",
+    "ariaDark": "Cambiar a modo claro",
+    "ariaLight": "Cambiar a modo oscuro"
+  },
+  "cartActions": {
+    "clear": "Vaciar carrito",
+    "remove": "Quitar producto",
+    "increase": "Aumentar cantidad",
+    "decrease": "Disminuir cantidad"
+  },
+  "cartSummary": {
+    "checkout": "Comprar",
+    "subtotal": "Subtotal: {{amount}}"
+  },
+  "language": {
+    "label": "Idioma",
+    "english": "Inglés",
+    "spanish": "Español",
+    "italian": "Italiano",
+    "portuguese": "Portugués"
+  },
+  "tagline": {
+    "subtitle": "Tech & Gadgets Prototype",
+    "footer": "Experiencia beta para visionarios del hardware.",
+    "highlight": "Glass UI",
+    "animation": "Framer Motion",
+    "pwa": "PWA Ready"
+  },
+  "catalog": {
+    "featuredCategories": "Categorías destacadas",
+    "uncategorized": "Sin categoría"
+  }
+}
