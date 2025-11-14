@@ -853,35 +853,31 @@ const App = () => {
               </div>
             </div>
           </motion.a>
-          <div className="hidden flex-1 items-center justify-end gap-4 md:flex">
-            <div className="flex flex-1 items-center justify-between gap-6 text-sm font-semibold text-slate-600 dark:text-slate-300">
-              <nav className="flex items-center gap-6">
-                <a href="#categories" className="transition hover:text-brand-500">{t('nav.categories')}</a>
-                <a href="#featured" className="transition hover:text-brand-500">{t('nav.featured')}</a>
-                <a href="#contact" className="transition hover:text-brand-500">{t('nav.contact')}</a>
-              </nav>
-              <LanguageSwitcher className="shrink-0" />
-            </div>
-            <div className="flex items-center gap-3">
-              <ThemeToggle />
-              <motion.a
-                whileHover={{ scale: 1.02 }}
-                whileTap={{ scale: 0.98 }}
-                href="#contact"
-                onMouseMove={setGlowPosition}
-                onMouseLeave={clearGlowPosition}
-                className="group relative hidden overflow-hidden rounded-full border border-white/60 bg-white/60 px-4 py-2 text-xs font-semibold text-slate-900 shadow-lg shadow-brand-500/30 backdrop-blur transition hover:border-brand-200 md:inline-flex dark:border-white/10 dark:bg-white/10 dark:text-slate-100"
-              >
-                <span
-                  className="pointer-events-none absolute inset-0 opacity-0 transition-opacity duration-200 group-hover:opacity-100"
-                  style={{ background: 'radial-gradient(circle at var(--glow-x, 50%) var(--glow-y, 50%), rgba(242, 182, 60, 0.6), rgba(242, 182, 60, 0.1) 65%)' }}
-                />
-                <span className="relative z-10 flex items-center gap-2">
-                  {t('buttons.connect')}
-                  <ArrowRight className="h-4 w-4" />
-                </span>
-              </motion.a>
-            </div>
+          <nav className="hidden flex-1 items-center justify-center gap-6 text-sm font-semibold text-slate-600 md:flex dark:text-slate-300">
+            <a href="#categories" className="transition hover:text-brand-500">{t('nav.categories')}</a>
+            <a href="#featured" className="transition hover:text-brand-500">{t('nav.featured')}</a>
+            <a href="#contact" className="transition hover:text-brand-500">{t('nav.contact')}</a>
+          </nav>
+          <div className="hidden items-center gap-3 md:flex">
+            <LanguageSwitcher className="shrink-0" />
+            <ThemeToggle />
+            <motion.a
+              whileHover={{ scale: 1.02 }}
+              whileTap={{ scale: 0.98 }}
+              href="#contact"
+              onMouseMove={setGlowPosition}
+              onMouseLeave={clearGlowPosition}
+              className="group relative hidden overflow-hidden rounded-full border border-white/60 bg-white/60 px-4 py-2 text-xs font-semibold text-slate-900 shadow-lg shadow-brand-500/30 backdrop-blur transition hover:border-brand-200 md:inline-flex dark:border-white/10 dark:bg-white/10 dark:text-slate-100"
+            >
+              <span
+                className="pointer-events-none absolute inset-0 opacity-0 transition-opacity duration-200 group-hover:opacity-100"
+                style={{ background: 'radial-gradient(circle at var(--glow-x, 50%) var(--glow-y, 50%), rgba(242, 182, 60, 0.6), rgba(242, 182, 60, 0.1) 65%)' }}
+              />
+              <span className="relative z-10 flex items-center gap-2">
+                {t('buttons.connect')}
+                <ArrowRight className="h-4 w-4" />
+              </span>
+            </motion.a>
           </div>
         </div>
         <nav className="mx-auto mt-3 flex w-full max-w-6xl items-center gap-3 rounded-full border border-white/30 bg-white/60 px-4 py-2 text-xs font-semibold text-slate-600 shadow-md shadow-slate-900/10 backdrop-blur md:hidden supports-[backdrop-filter]:bg-white/45 dark:border-white/10 dark:bg-slate-900/60 dark:text-slate-300">
